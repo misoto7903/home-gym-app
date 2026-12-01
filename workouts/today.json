@@ -1,0 +1,21 @@
+{
+  "sessionId": "W01-D01",
+  "name": "Full Body Functional Engine",
+  "date": "2026-11-30",
+  "source": "Reconstructed WOD only; full original session unavailable",
+  "wod": {
+    "name": "THE HYBRID FIVE",
+    "type": "interval",
+    "rounds": 5,
+    "intervalSeconds": 300,
+    "workCapSeconds": 270,
+    "totalSeconds": 1500,
+    "movements": [
+      "400 m Run",
+      "15 KB Swings",
+      "10 DB Push Press",
+      "12 DB Walking Lunges (6 per side)",
+      "8 Burpees"
+    ]
+  }
+}
