@@ -1,21 +1,58 @@
 {
   "sessionId": "W01-D01",
-  "name": "Full Body Functional Engine",
   "date": "2026-11-30",
-  "source": "Reconstructed WOD only; full original session unavailable",
+  "name": "Full Body Functional Engine",
+  "source": "Recovered original conversation excerpts; cooldown incomplete; exact later HTML revision unavailable",
+  "mobility": [
+    "World’s Greatest Stretch 5 per side",
+    "Hip Openers 8 per side",
+    "Ankle Rocks 10 per side",
+    "Thoracic Rotations 8 per side",
+    "Arm Circles 10 per direction"
+  ],
+  "warmup": {
+    "rounds": 2,
+    "movements": [
+      "Jump Rope 60 sec",
+      "Air Squats 10",
+      "Light KB Deadlifts 10",
+      "Push-ups 8",
+      "Light Single-arm DB Rows 8 per side"
+    ]
+  },
+  "strength": {
+    "movements": [
+      "DB Bench Press 4 × 8",
+      "DB Romanian Deadlift 4 × 10"
+    ],
+    "intervalSeconds": 180,
+    "repsInReserve": 2,
+    "note": "Exact sequencing not recovered"
+  },
   "wod": {
     "name": "THE HYBRID FIVE",
-    "type": "interval",
     "rounds": 5,
     "intervalSeconds": 300,
     "workCapSeconds": 270,
-    "totalSeconds": 1500,
     "movements": [
       "400 m Run",
-      "15 KB Swings",
+      "15 Russian KB Swings",
       "10 DB Push Press",
       "12 DB Walking Lunges (6 per side)",
       "8 Burpees"
-    ]
+    ],
+    "type": "interval",
+    "targetRoundSeconds": [
+      225,
+      270
+    ],
+    "totalSeconds": 1500
+  },
+  "cooldown": {
+    "verified": [
+      "Slow Walk / Deep Breathing 60 sec"
+    ],
+    "partialText": "kneeling hip",
+    "remaining": null
   }
 }
