@@ -1,58 +1,59 @@
 {
-  "sessionId": "W01-D01",
-  "date": "2026-11-30",
-  "name": "Full Body Functional Engine",
-  "source": "Recovered original conversation excerpts; cooldown incomplete; exact later HTML revision unavailable",
+  "sessionId": "W01-D02",
+  "date": "2026-12-02",
+  "name": "Upper Body Engine",
+  "source": "Original home training plan",
   "mobility": [
-    "World’s Greatest Stretch 5 per side",
-    "Hip Openers 8 per side",
-    "Ankle Rocks 10 per side",
-    "Thoracic Rotations 8 per side",
-    "Arm Circles 10 per direction"
+    "Arm Circles 10 each direction",
+    "Thoracic Open Books 6 per side",
+    "Scapular Push-ups 10",
+    "Wall Slides 10",
+    "Wrist Rocks 10"
   ],
   "warmup": {
     "rounds": 2,
     "movements": [
-      "Jump Rope 60 sec",
-      "Air Squats 10",
-      "Light KB Deadlifts 10",
-      "Push-ups 8",
-      "Light Single-arm DB Rows 8 per side"
+      "Jump Rope 45 sec",
+      "Light DB Floor Press 10",
+      "Light Chest-supported DB Row 10",
+      "Dead Bug 8 per side"
     ]
   },
   "strength": {
     "movements": [
-      "DB Bench Press 4 × 8",
-      "DB Romanian Deadlift 4 × 10"
+      "Chest-supported DB Row 4 × 10",
+      "DB Bench Press 4 × 8"
     ],
     "intervalSeconds": 180,
     "repsInReserve": 2,
-    "note": "Exact sequencing not recovered"
+    "note": "Every 3 min complete both movements, then rest for remaining time. 2 reps in reserve."
   },
   "wod": {
-    "name": "THE HYBRID FIVE",
+    "name": "THE UPPER ENGINE",
+    "type": "interval",
     "rounds": 5,
     "intervalSeconds": 300,
     "workCapSeconds": 270,
-    "movements": [
-      "400 m Run",
-      "15 Russian KB Swings",
-      "10 DB Push Press",
-      "12 DB Walking Lunges (6 per side)",
-      "8 Burpees"
-    ],
-    "type": "interval",
+    "totalSeconds": 1500,
     "targetRoundSeconds": [
       225,
       270
     ],
-    "totalSeconds": 1500
+    "movements": [
+      "400 m Run",
+      "12 Alternating DB Hang Clean (6 per side)",
+      "10 Push-ups",
+      "40 m Suitcase Carry (20 m per side)",
+      "30 Mountain Climbers (15 per side)"
+    ]
   },
   "cooldown": {
     "verified": [
-      "Slow Walk / Deep Breathing 60 sec"
-    ],
-    "partialText": "kneeling hip",
-    "remaining": null
+      "Slow Walk / Deep Breathing 60 sec",
+      "Doorway Chest Stretch 30 sec per side",
+      "Child's Pose Side Reach 30 sec per side",
+      "Cross-body Shoulder Stretch 30 sec per side",
+      "Standing Calf Stretch 30 sec per side"
+    ]
   }
 }
