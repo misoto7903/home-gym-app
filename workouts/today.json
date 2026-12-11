@@ -1,59 +1,57 @@
 {
-  "sessionId": "W01-D02",
-  "date": "2026-12-02",
-  "name": "Upper Body Engine",
+  "sessionId": "W02-D01",
+  "date": "2026-12-11",
+  "name": "Before the Getaway",
   "source": "Original home training plan",
   "mobility": [
-    "Arm Circles 10 each direction",
-    "Thoracic Open Books 6 per side",
-    "Scapular Push-ups 10",
-    "Wall Slides 10",
-    "Wrist Rocks 10"
+    "World's Greatest Stretch 5 per side",
+    "90/90 Hip Switches 10 total",
+    "Ankle Rocks 10 per side",
+    "Thoracic Rotations 6 per side",
+    "Arm Circles 10 each direction"
   ],
   "warmup": {
     "rounds": 2,
     "movements": [
       "Jump Rope 45 sec",
-      "Light DB Floor Press 10",
-      "Light Chest-supported DB Row 10",
-      "Dead Bug 8 per side"
+      "Air Squats 10",
+      "Light KB Deadlifts 10",
+      "Light DB Bench Press 10",
+      "Bird Dog 6 per side",
+      "Rest 20–30 sec between rounds"
     ]
   },
   "strength": {
     "movements": [
-      "Chest-supported DB Row 4 × 10",
+      "Double DB Front Squat 4 × 8",
       "DB Bench Press 4 × 8"
     ],
     "intervalSeconds": 180,
     "repsInReserve": 2,
-    "note": "Every 3 min complete both movements, then rest for remaining time. 2 reps in reserve."
+    "note": "Every 3 min complete both movements; rest remaining time. RIR 2–3."
   },
   "wod": {
-    "name": "THE UPPER ENGINE",
-    "type": "interval",
-    "rounds": 5,
-    "intervalSeconds": 300,
-    "workCapSeconds": 270,
+    "name": "THE GETAWAY ENGINE",
+    "type": "amrap",
     "totalSeconds": 1500,
-    "targetRoundSeconds": [
-      225,
-      270
-    ],
+    "durationSeconds": 1500,
     "movements": [
       "400 m Run",
-      "12 Alternating DB Hang Clean (6 per side)",
-      "10 Push-ups",
-      "40 m Suitcase Carry (20 m per side)",
-      "30 Mountain Climbers (15 per side)"
-    ]
+      "15 Russian KB Swings",
+      "10 DB Push Press",
+      "12 Single-arm DB Rows (6 per side)",
+      "40 m Farmer's Carry",
+      "6 Burpees"
+    ],
+    "note": "Continuous 25 min AMRAP. Target 4–5 rounds, 5–6 min per round. No mandatory rest. RPE 8–9."
   },
   "cooldown": {
     "verified": [
-      "Slow Walk / Deep Breathing 60 sec",
+      "Slow Walk & Deep Breathing 60 sec",
+      "Kneeling Hip Flexor Stretch 30 sec per side",
+      "Standing Calf Stretch 30 sec per side",
       "Doorway Chest Stretch 30 sec per side",
-      "Child's Pose Side Reach 30 sec per side",
-      "Cross-body Shoulder Stretch 30 sec per side",
-      "Standing Calf Stretch 30 sec per side"
+      "Child's Pose with Side Reach 30 sec per side"
     ]
   }
 }
